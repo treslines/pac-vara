@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 import android.media.AudioAttributes
 import android.media.AudioFormat

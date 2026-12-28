@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 import kotlin.math.PI
 import kotlin.math.abs

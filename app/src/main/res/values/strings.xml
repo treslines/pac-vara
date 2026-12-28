@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">Pac-Vara</string>
+    <string name="app_name" translatable="false">Capiman</string>
     <string name="tempo">Time</string>
     <string name="pontos">Points</string>
     <string name="vidas">Lives</string>

@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 import android.app.Application
 import android.content.Context
@@ -18,7 +18,7 @@ import androidx.lifecycle.viewModelScope
 
 /** Mantém a partida viva quando a tela gira e guarda uma cópia em SharedPreferences. */
 class JogoViewModel(app: Application) : AndroidViewModel(app) {
-    private val memoria = app.getSharedPreferences("pacvara", Context.MODE_PRIVATE)
+    private val memoria = app.getSharedPreferences("capiman", Context.MODE_PRIVATE)
     private val caixaDeSom = CaixaDeSom(viewModelScope)
     val avaliacao = Avaliacao(app)
     val jogo = Jogo().apply { memoria.getString("partida", null)?.let(::restaurar) }

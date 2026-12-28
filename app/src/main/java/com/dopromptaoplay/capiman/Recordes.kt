@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 /** Uma linha do placar. Guardada como texto: pontos, segundos, se zerou e o nome. */
 data class Recorde(val nome: String, val pontos: Int, val segundos: Int, val zerou: Boolean)

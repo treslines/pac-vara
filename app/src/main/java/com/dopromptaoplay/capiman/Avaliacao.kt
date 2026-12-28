@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 import android.app.Activity
 import android.content.Context
@@ -24,14 +24,14 @@ class Avaliacao(contexto: Context) {
     fun preparar() {
         play.requestReviewFlow().addOnCompleteListener {
             convite = if (it.isSuccessful) it.result else null
-            Log.d("PacVara", "avaliação: " + if (it.isSuccessful) "convite pronto" else "sem convite, ${it.exception?.message}")
+            Log.d("Capiman", "avaliação: " + if (it.isSuccessful) "convite pronto" else "sem convite, ${it.exception?.message}")
         }
     }
 
     fun mostrar(tela: Activity) {
         val atual = convite ?: return
         convite = null
-        play.launchReviewFlow(tela, atual).addOnCompleteListener { Log.d("PacVara", "avaliação: terminou") }
+        play.launchReviewFlow(tela, atual).addOnCompleteListener { Log.d("Capiman", "avaliação: terminou") }
     }
 
     /** A pessoa já voltou a jogar: não atrapalha. */

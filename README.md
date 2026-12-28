@@ -1,7 +1,9 @@
-# Pac-Vara
+# Capiman
 
 Um jogo de labirinto feito com IA em HTML e refeito em Jetpack Compose, sem biblioteca de jogos.
 Quatro fases com cenário e música próprios, uma capivara, quatro predadores, um peixe elétrico, guloseimas, vida extra e dez idiomas. Projeto do canal **Do Prompt ao Play**.
+
+No Youtube vídeo o jogo se chama **Pac-Vara**. Para a Play Store ele ganhou o nome **Capiman**; o código é o mesmo.
 
 ## Como rodar
 1. Abra esta pasta no Android Studio.
@@ -33,7 +35,7 @@ Rodando pelo Android Studio ela não aparece. Para ver de verdade:
 2. No celular, deixe essa conta como a principal da Play Store e instale o app por lá.
 3. Termine uma fase. Se você já avaliou o app, apague a avaliação antes.
 
-No teste interno não existe limite de vezes. O que acontece aparece no Logcat, com o filtro `PacVara`.
+No teste interno não existe limite de vezes. O que acontece aparece no Logcat, com o filtro `Capiman`.
 
 ## Letras
 Baloo 2 e, em russo, Nunito, reduzidas para caber no app. As duas são livres (SIL Open Font License); as licenças estão em `assets/licencas`.

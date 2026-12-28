@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.dopromptaoplay.pacvara"
+    namespace = "com.dopromptaoplay.capiman"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -12,11 +12,19 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.dopromptaoplay.pacvara"
+        applicationId = "com.dopromptaoplay.capiman"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+        }
     }
 
     compileOptions {

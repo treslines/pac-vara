@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 /** Os mesmos sprites do HTML. Cada letra é uma cor, o ponto é transparente. */
 val CORES = mapOf(

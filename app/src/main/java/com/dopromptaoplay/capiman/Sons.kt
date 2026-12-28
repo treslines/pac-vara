@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 /** Os mesmos sons do HTML. */
 // onda, início, duração, frequência inicial, frequência final, volume

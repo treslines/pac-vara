@@ -5,7 +5,7 @@
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
-        android:theme="@style/Theme.PacVara">
+        android:theme="@style/Theme.Capiman">
         <activity
             android:name=".MainActivity"
             android:exported="true"

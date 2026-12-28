@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 /** Os mesmos mapas e enfeites do HTML, copiados sem mudar nenhuma letra. */
 // # parede   . laranja   C capivara   J jacaré   O onça   A anaconda   P piranha

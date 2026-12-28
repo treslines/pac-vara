@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 import android.graphics.Bitmap
 import androidx.compose.ui.geometry.Offset

@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas

@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PacVara"
+rootProject.name = "Capiman"
 include(":app")

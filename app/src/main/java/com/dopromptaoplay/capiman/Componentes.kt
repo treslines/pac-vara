@@ -1,4 +1,4 @@
-package com.dopromptaoplay.pacvara
+package com.dopromptaoplay.capiman
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
