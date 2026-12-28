@@ -1,0 +1,30 @@
+<resources>
+    <string name="tempo">時間</string>
+    <string name="pontos">点数</string>
+    <string name="vidas">残り</string>
+    <string name="fase">ステージ%1$d</string>
+    <string name="pausar">停止</string>
+    <string name="continuar">再開</string>
+    <string name="sair">終了</string>
+    <string name="placar">ランキング</string>
+    <string name="som">音</string>
+    <string name="pronto">スワイプで開始</string>
+    <string name="pausado">一時停止中</string>
+    <string name="pausado_dica">スワイプで再開</string>
+    <string name="pego">つかまった！</string>
+    <string name="passou">クリア！</string>
+    <string name="venceu">全クリア！</string>
+    <string name="perdeu">ゲームオーバー</string>
+    <string name="sair_titulo">ゲームを終了しますか？</string>
+    <string name="sair_texto">プレイ中のゲームが終わり、アプリが閉じます。</string>
+    <string name="ficar">続ける</string>
+    <string name="nome">名前</string>
+    <string name="salvar">保存</string>
+    <string name="pular">スキップ</string>
+    <string name="fechar">閉じる</string>
+    <string name="placar_vazio">まだ記録がありません</string>
+    <string name="fase_lagoa">ラグーン</string>
+    <string name="fase_mata">ジャングル</string>
+    <string name="fase_pantano">沼</string>
+    <string name="fase_noite">夜のジャングル</string>
+</resources>

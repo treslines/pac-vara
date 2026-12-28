@@ -1,0 +1,30 @@
+<resources>
+    <string name="tempo">समय</string>
+    <string name="pontos">अंक</string>
+    <string name="vidas">जान</string>
+    <string name="fase">स्तर %1$d</string>
+    <string name="pausar">रोकें</string>
+    <string name="continuar">जारी</string>
+    <string name="sair">बाहर</string>
+    <string name="placar">स्कोर</string>
+    <string name="som">आवाज़</string>
+    <string name="pronto">शुरू करने को स्वाइप करें</string>
+    <string name="pausado">रुका हुआ</string>
+    <string name="pausado_dica">जारी रखने को स्वाइप करें</string>
+    <string name="pego">पकड़े गए!</string>
+    <string name="passou">स्तर पूरा!</string>
+    <string name="venceu">आप जीत गए!</string>
+    <string name="perdeu">खेल खत्म</string>
+    <string name="sair_titulo">खेल छोड़ें?</string>
+    <string name="sair_texto">यह खेल खत्म होगा और ऐप बंद हो जाएगा।</string>
+    <string name="ficar">रुकें</string>
+    <string name="nome">आपका नाम</string>
+    <string name="salvar">सेव करें</string>
+    <string name="pular">छोड़ें</string>
+    <string name="fechar">बंद करें</string>
+    <string name="placar_vazio">अभी कोई नहीं। आप बनेंगे?</string>
+    <string name="fase_lagoa">झील</string>
+    <string name="fase_mata">जंगल</string>
+    <string name="fase_pantano">दलदल</string>
+    <string name="fase_noite">रात का जंगल</string>
+</resources>

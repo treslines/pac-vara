@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name" translatable="false">Pac-Vara</string>
+    <string name="tempo">Time</string>
+    <string name="pontos">Points</string>
+    <string name="vidas">Lives</string>
+    <string name="fase">Level %1$d</string>
+    <string name="pausar">Pause</string>
+    <string name="continuar">Resume</string>
+    <string name="sair">Quit</string>
+    <string name="placar">Scores</string>
+    <string name="som">Sound</string>
+    <string name="pronto">Swipe to start</string>
+    <string name="pausado">Paused</string>
+    <string name="pausado_dica">Swipe to resume</string>
+    <string name="pego">Got you!</string>
+    <string name="passou">Level done!</string>
+    <string name="venceu">You win!</string>
+    <string name="perdeu">Game over</string>
+    <string name="sair_titulo">Quit the game?</string>
+    <string name="sair_texto">This match will end and the app will close.</string>
+    <string name="ficar">Stay</string>
+    <string name="nome">Your name</string>
+    <string name="salvar">Save</string>
+    <string name="pular">Skip</string>
+    <string name="fechar">Close</string>
+    <string name="placar_vazio">No scores yet. Be the first!</string>
+    <string name="fase_lagoa">Lagoon</string>
+    <string name="fase_mata">Jungle</string>
+    <string name="fase_pantano">Swamp</string>
+    <string name="fase_noite">Night jungle</string>
+</resources>

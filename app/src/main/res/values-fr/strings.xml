@@ -1,0 +1,30 @@
+<resources>
+    <string name="tempo">Temps</string>
+    <string name="pontos">Points</string>
+    <string name="vidas">Vies</string>
+    <string name="fase">Niveau %1$d</string>
+    <string name="pausar">Pause</string>
+    <string name="continuar">Reprendre</string>
+    <string name="sair">Quitter</string>
+    <string name="placar">Scores</string>
+    <string name="som">Son</string>
+    <string name="pronto">Glisse pour jouer</string>
+    <string name="pausado">Pause</string>
+    <string name="pausado_dica">Glisse pour reprendre</string>
+    <string name="pego">Attrapé !</string>
+    <string name="passou">Niveau réussi !</string>
+    <string name="venceu">Gagné !</string>
+    <string name="perdeu">Perdu</string>
+    <string name="sair_titulo">Quitter le jeu ?</string>
+    <string name="sair_texto">La partie va finir et l’appli va se fermer.</string>
+    <string name="ficar">Rester</string>
+    <string name="nome">Ton nom</string>
+    <string name="salvar">Garder</string>
+    <string name="pular">Passer</string>
+    <string name="fechar">Fermer</string>
+    <string name="placar_vazio">Personne ici. Toi, peut-être ?</string>
+    <string name="fase_lagoa">Lagune</string>
+    <string name="fase_mata">Jungle</string>
+    <string name="fase_pantano">Marais</string>
+    <string name="fase_noite">Jungle de nuit</string>
+</resources>

@@ -1,0 +1,30 @@
+<resources>
+    <string name="tempo">时间</string>
+    <string name="pontos">得分</string>
+    <string name="vidas">生命</string>
+    <string name="fase">第%1$d关</string>
+    <string name="pausar">暂停</string>
+    <string name="continuar">继续</string>
+    <string name="sair">退出</string>
+    <string name="placar">排行榜</string>
+    <string name="som">声音</string>
+    <string name="pronto">滑动开始</string>
+    <string name="pausado">已暂停</string>
+    <string name="pausado_dica">滑动继续</string>
+    <string name="pego">被抓住了！</string>
+    <string name="passou">过关！</string>
+    <string name="venceu">你赢了！</string>
+    <string name="perdeu">游戏结束</string>
+    <string name="sair_titulo">退出游戏？</string>
+    <string name="sair_texto">本局将结束，应用会关闭。</string>
+    <string name="ficar">留下</string>
+    <string name="nome">你的名字</string>
+    <string name="salvar">保存</string>
+    <string name="pular">跳过</string>
+    <string name="fechar">关闭</string>
+    <string name="placar_vazio">还没有记录，等你来！</string>
+    <string name="fase_lagoa">湖泊</string>
+    <string name="fase_mata">丛林</string>
+    <string name="fase_pantano">沼泽</string>
+    <string name="fase_noite">丛林之夜</string>
+</resources>

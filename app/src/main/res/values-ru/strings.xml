@@ -1,0 +1,30 @@
+<resources>
+    <string name="tempo">Время</string>
+    <string name="pontos">Очки</string>
+    <string name="vidas">Жизни</string>
+    <string name="fase">Этап %1$d</string>
+    <string name="pausar">Пауза</string>
+    <string name="continuar">Далее</string>
+    <string name="sair">Выход</string>
+    <string name="placar">Рекорды</string>
+    <string name="som">Звук</string>
+    <string name="pronto">Проведи, чтобы начать</string>
+    <string name="pausado">Пауза</string>
+    <string name="pausado_dica">Проведи, чтобы играть</string>
+    <string name="pego">Попался!</string>
+    <string name="passou">Этап пройден!</string>
+    <string name="venceu">Победа!</string>
+    <string name="perdeu">Конец игры</string>
+    <string name="sair_titulo">Выйти из игры?</string>
+    <string name="sair_texto">Партия закончится, и приложение закроется.</string>
+    <string name="ficar">Остаться</string>
+    <string name="nome">Твоё имя</string>
+    <string name="salvar">Сохранить</string>
+    <string name="pular">Нет</string>
+    <string name="fechar">Закрыть</string>
+    <string name="placar_vazio">Пока никого. Будешь первым?</string>
+    <string name="fase_lagoa">Лагуна</string>
+    <string name="fase_mata">Лес</string>
+    <string name="fase_pantano">Болото</string>
+    <string name="fase_noite">Ночной лес</string>
+</resources>

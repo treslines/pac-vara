@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.PacVara" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fundo</item>
+    </style>
+    <color name="fundo">#0B1220</color>
+    <color name="icone_fundo">#7FB069</color>
+</resources>
