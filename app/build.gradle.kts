@@ -1,12 +1,24 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
 }
 
+// a assinatura da Play Store fica no keystore.properties, que não vai para o Git
+// sem esse arquivo o projeto abre e roda igual, só a versão release sai sem assinatura
+val arquivoDaChave = rootProject.file("keystore.properties")
+val chave = Properties().apply {
+    if (arquivoDaChave.exists()) arquivoDaChave.inputStream().use(::load)
+}
+
+fun dadoDaChave(nome: String): String =
+    chave.getProperty(nome)?.takeIf { it.isNotBlank() } ?: error("Falta '$nome' no keystore.properties")
+
 android {
     namespace = "com.dopromptaoplay.capiman"
     compileSdk {
-        version = release(36) {
+        version = release(37) {
             minorApiLevel = 1
         }
     }
@@ -16,11 +28,23 @@ android {
         minSdk = 24
         targetSdk = 36
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
+    }
+
+    signingConfigs {
+        if (arquivoDaChave.exists()) {
+            create("release") {
+                storeFile = rootProject.file(dadoDaChave("storeFile"))
+                storePassword = dadoDaChave("storePassword")
+                keyAlias = dadoDaChave("keyAlias")
+                keyPassword = dadoDaChave("keyPassword")
+            }
+        }
     }
 
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("release")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))

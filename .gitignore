@@ -4,3 +4,11 @@ local.properties
 .idea/
 .kotlin/
 *.iml
+
+# Release signing secrets
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+keystores/
