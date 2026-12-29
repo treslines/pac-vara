@@ -3,6 +3,7 @@ package com.dopromptaoplay.capiman
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -13,6 +14,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.displayCutout
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -43,7 +45,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -51,6 +55,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import kotlin.math.abs
 
+private const val POLITICA_DE_PRIVACIDADE = "https://sites.google.com/view/capimanapp/home"
 private val Marca = Color(0xFF172338)
 private val NOMES_DAS_FASES = listOf(R.string.fase_lagoa, R.string.fase_mata, R.string.fase_pantano, R.string.fase_noite)
 private val MEDALHAS = listOf(0xFFFBBF24, 0xFFC9D1DC, 0xFFE39A5B).map { Color(it) }
@@ -126,16 +131,23 @@ fun TelaDoJogo(modelo: JogoViewModel, aoAvaliar: () -> Unit, aoSair: () -> Unit)
                         if (!confirmarSaida && !verRecordes) Aviso(placar)
                     }
                 }
+                val parado = placar.estado == Estado.PRONTO || placar.estado == Estado.PAUSADO
                 if (maxWidth > maxHeight) {
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-                        topo(Modifier.width(300.dp))
+                        Column(Modifier.width(300.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                            topo(Modifier.fillMaxWidth())
+                            LinkDePrivacidade(visivel = parado)
+                        }
                         labirinto(Modifier.weight(1f, fill = false))
                     }
                 } else {
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        topo(Modifier.fillMaxWidth())
-                        Spacer(Modifier.height(14.dp))
-                        labirinto(Modifier.weight(1f, fill = false))
+                    Column(Modifier.fillMaxHeight(), horizontalAlignment = Alignment.CenterHorizontally) {
+                        Column(Modifier.weight(1f), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
+                            topo(Modifier.fillMaxWidth())
+                            Spacer(Modifier.height(14.dp))
+                            labirinto(Modifier.weight(1f, fill = false))
+                        }
+                        LinkDePrivacidade(visivel = parado)
                     }
                 }
             }
@@ -178,6 +190,18 @@ private fun Topo(
         Marcador("relogio", relogio(placar.segundos), stringResource(R.string.tempo), pilula)
         Marcador("coracao", "${placar.vidas}", stringResource(R.string.vidas), pilula)
     }
+}
+
+/** O Google pede a política também dentro do app. Só aparece com o jogo parado, mas o lugar fica guardado para o labirinto não pular. */
+@Composable
+private fun LinkDePrivacidade(visivel: Boolean) = Box(Modifier.height(48.dp), contentAlignment = Alignment.Center) {
+    if (!visivel) return@Box
+    val navegador = LocalUriHandler.current
+    Box(
+        // sem navegador no aparelho não há o que abrir, e o jogo não pode cair por isso
+        Modifier.fillMaxHeight().clip(CircleShape).clickable(role = Role.Button) { runCatching { navegador.openUri(POLITICA_DE_PRIVACIDADE) } }.padding(horizontal = 16.dp),
+        contentAlignment = Alignment.Center,
+    ) { Texto(stringResource(R.string.privacidade), tamanho = 13.sp, cor = Color(0xFF8593AB), forte = false) }
 }
 
 @Composable
